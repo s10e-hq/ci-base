@@ -1,4 +1,4 @@
 include:
-  - component: gitlab.s10e.net/s10e/ci-components/container@~latest
+  - component: gitlab.s10e.net/s10e/ci-components/container@master
     inputs:
       tag_strategy: calver
